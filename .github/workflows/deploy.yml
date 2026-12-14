@@ -55,7 +55,7 @@ env:
   CUSTOM_DOMAIN: ""
   # Where "Report a problem" goes: a GitHub "new issue" address, a mailto: address or any other https
   # address (docs/development.md, "Hosting your own copy"). Empty: this repository's issues.
-  REPORT_URL: ""
+  REPORT_URL: "mailto:poitras.csed.dal@gmail.com"
 
 jobs:
   build:
