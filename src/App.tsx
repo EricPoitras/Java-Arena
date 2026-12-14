@@ -63,7 +63,7 @@ function Footer() {
                 Java <b>Arena</b>
               </span>
             </Link>
-            <p>Learn Java with the real compiler, running in your browser. Free and non-commercial.</p>
+            <p>This instance is operated by Dalhousie University. It is independent of the original Java-Arena website. Learn Java with the real compiler, running in your browser. Free and non-commercial.</p>
           </div>
           <div className="footer-col">
             <h2>Learn</h2>
