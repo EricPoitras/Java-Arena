@@ -63,7 +63,7 @@ function Footer() {
                 Java <b>Arena</b>
               </span>
             </Link>
-            <p>This instance is operated by Dalhousie University. It is independent of the original Java-Arena website. Learn Java with the real compiler, running in your browser. Free and non-commercial.</p>
+            <p>Learn Java with the real compiler, running in your browser. Free and non-commercial.</p>
           </div>
           <div className="footer-col">
             <h2>Learn</h2>
@@ -127,7 +127,7 @@ function Footer() {
         <ArenaFamily />
         <div className="footer-bottom">
           <p>
-            The course's lessons follow the order and topics of{" "}
+            This instance is operated by Dalhousie University. It is independent of the original Java-Arena website. The course's lessons follow the order and topics of{" "}
             <a href={MOOC_URL} target="_blank" rel="noopener noreferrer">
               Java Programming{ext}
             </a>{" "}
