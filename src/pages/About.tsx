@@ -16,6 +16,9 @@ export default function About() {
   return (
     <div className="narrow about md">
       <div className="page-head">
+        <h1>About this Java-Arena Instance</h1>
+        <p>This instance of Java-Arena is operated by Dalhousie University for educational and research purposes. It is an independent adaptation of the original Java-Arena project. The original project's author does not operate this instance and is not responsible for its administration or any data collected through its use. Dalhousie University is responsible for the operation of this instance and for any data collection associated with its educational or research activities.</p>
+                
         <h1>About and credits</h1>
         <p className="lead">Java Arena is a free, non-commercial site for learning Java, with real compiling and running in the browser.</p>
       </div>
